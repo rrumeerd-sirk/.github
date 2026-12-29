@@ -2,11 +2,11 @@
 
 <img width="736" height="244" alt="390616967697085900" src="https://github.com/user-attachments/assets/ec85105e-b0e4-4a0c-a390-fb6d39c7cd8f" />
 
-hey i'm [rrumeerD](github.com/rrumeerd)
+hey i'm [rrumeerD](https://github.com/rrumeerd)
 
 I make random shit in my freetime
 
-founder @ [the m3nu](rrumeerd.github.io) </br>
+founder @ [the m3nu](https://rrumeerd.github.io) </br>
 </br>
 
 
@@ -38,7 +38,7 @@ i love that one part in the song [Field of Hopes and Dreams (From ¨DELTARUNE Pi
 
 ## projects
 
-- [the m3nu](github.com/rrumeerd/rrumeerd.github.io)
+- [the m3nu](https://github.com/rrumeerd/rrumeerd.github.io)
 - random web ports lmao
 
 note: ion really post most of my projects here, idk why
