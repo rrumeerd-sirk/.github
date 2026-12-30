@@ -27,14 +27,7 @@ reverse engineer (i :heart: ghidra)
 i use debian btw
 
 i love that one part in the song [Field of Hopes and Dreams (From ¨DELTARUNE Piano Collection Vol. 1¨) Credits Edition](https://open.spotify.com/intl-nl/track/2P9z40ma2EcTPwpm8udo26?si=777fb680de8b4a7a)
-
-## contact
-
-[discord](https://discord.gg/HfEuD5wV) </br>
-
-[email](mailto:g56724129@gmail.com) </br>
-
-[instagram](https://instagram.com/rrumeerd.sirk)
+stagram.com/rrumeerd.sirk)
 
 ## projects
 
