@@ -15,7 +15,7 @@ founder @ [the m3nu](https://rrumeerd.github.io) </br>
 
 ## what i do
 
-work on shit (lmao), mainly random webports and sidequests. 
+i work on shit (lmao), mainly random webports and sidequests. 
 
 i decompile games (port games to the web)
 
