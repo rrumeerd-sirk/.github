@@ -20,7 +20,7 @@ work on shit (lmao), mainly random webports and sidequests.
 
 game decompiler (port games to the web)
 
-i make [music](https://open.spotify.com/artist/5kjy3yhVD6pAbv1hApNVod)
+[i make music](https://open.spotify.com/artist/5kjy3yhVD6pAbv1hApNVod)
 
 reverse engineer (i :heart: ghidra)
 
