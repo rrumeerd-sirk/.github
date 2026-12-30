@@ -1,4 +1,3 @@
-# rrumeerD
 
 <img width="736" height="244" alt="390616967697085900" src="https://github.com/user-attachments/assets/ec85105e-b0e4-4a0c-a390-fb6d39c7cd8f" />
 
@@ -18,11 +17,9 @@ founder @ [the m3nu](https://rrumeerd.github.io) </br>
 
 work on shit (lmao), mainly random webports and sidequests. 
 
-game decompiler (port games to the web)
+i decompile games (port games to the web)
 
 [i make music](https://open.spotify.com/artist/5kjy3yhVD6pAbv1hApNVod)
-
-reverse engineer (i :heart: ghidra)
 
 i use debian btw
 
