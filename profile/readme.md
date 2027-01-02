@@ -27,6 +27,10 @@ i use debian btw </br>
 
 i love that one part in the song [Field of Hopes and Dreams (From ¨DELTARUNE Piano Collection Vol. 1¨) - Credits Version](https://open.spotify.com/intl-nl/track/2P9z40ma2EcTPwpm8udo26?si=777fb680de8b4a7a)
 
+i am on google
+
+i am a human
+
 ## projects
 
 - [the m3nu](https://github.com/rrumeerd/rrumeerd.github.io)
