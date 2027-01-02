@@ -1,5 +1,4 @@
-
-<img width="780" height="484" alt="390616967697085900" src="https://gonintendo.com/attachments/image/70676/file/medium-7748b9a18d07ad33cda24e9cab739b87.jpg" />
+<img width="780" height="484" alt="390616967697085900" src="https://github.com/rrumeerd-sirk/.github/blob/main/banner.gif?raw=true" />
 
 hey i'm [rrumeerD](https://github.com/rrumeerd)
 
