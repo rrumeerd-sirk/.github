@@ -1,5 +1,5 @@
 
-<img width="736" height="244" alt="390616967697085900" src="https://github.com/user-attachments/assets/ec85105e-b0e4-4a0c-a390-fb6d39c7cd8f" />
+<img width="780" height="484" alt="390616967697085900" src="https://gonintendo.com/attachments/image/70676/file/medium-7748b9a18d07ad33cda24e9cab739b87.jpg" />
 
 hey i'm [rrumeerD](https://github.com/rrumeerd)
 
